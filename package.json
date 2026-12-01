@@ -1,0 +1,72 @@
+{
+  "name": "matecha",
+  "version": "3.9.0",
+  "description": "Material 3 Expressive web components + React wrappers (API-compatible with @material/web 2.5.0)",
+  "type": "module",
+  "license": "Apache-2.0",
+  "main": "dist/all.js",
+  "module": "dist/all.js",
+  "exports": {
+    ".": {
+      "types": "./dist/all.d.ts",
+      "default": "./dist/all.js"
+    },
+    "./all": {
+      "types": "./dist/all.d.ts",
+      "default": "./dist/all.js"
+    },
+    "./components/*": "./dist/components/*",
+    "./core/*": "./dist/core/*",
+    "./react": {
+      "types": "./dist/react/index.d.ts",
+      "default": "./dist/react/index.js"
+    },
+    "./react/*": {
+      "types": "./dist/react/components/*.d.ts",
+      "default": "./dist/react/components/*.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "matecha-*-all*.js",
+    "custom-elements.json",
+    "llms.txt",
+    "llms-full.txt"
+  ],
+  "scripts": {
+    "build": "node scripts/build-react.mjs && node scripts/build.mjs",
+    "docs": "node scripts/build-docs.mjs",
+    "docs:text": "node scripts/build-docs.mjs --no-shots",
+    "docs:dark": "node scripts/build-docs.mjs --theme=dark",
+    "meta": "node scripts/build-meta.mjs",
+    "all": "npm run typecheck && npm run build && npm run docs && npm run meta",
+    "typecheck": "tsc -p tsconfig.json",
+    "react": "node scripts/build-react.mjs",
+    "test:react": "npm run build && node scripts/test-react.mjs"
+  },
+  "devDependencies": {
+    "acorn": "^8.14.0",
+    "acorn-walk": "^8.3.4",
+    "playwright": "^1.50.0",
+    "typescript": "^5.6.0",
+    "esbuild": "^0.24.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "@types/react": "^19.0.0"
+  },
+  "customElements": "custom-elements.json",
+  "types": "dist/all.d.ts",
+  "peerDependencies": {
+    "react": ">=18",
+    "@types/react": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    },
+    "@types/react": {
+      "optional": true
+    }
+  }
+}
