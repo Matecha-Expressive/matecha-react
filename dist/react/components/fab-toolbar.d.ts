@@ -7,7 +7,7 @@ export declare const MdToolbarFab: import("react").ForwardRefExoticComponent<Par
 export declare const MdFabToolbar: import("react").ForwardRefExoticComponent<Partial<Pick<MdFabToolbarElement, "variant" | "horizontal" | "expanded" | "autoClose">> & import("../create-component.js").ExtraAttrs<"vertical"> & import("../create-component.js").EventHandlers<{
     onExpandedChange: "expanded-change";
     onToggle: "toggle";
-}> & Omit<import("react").HTMLAttributes<MdFabToolbarElement>, "variant" | "vertical" | "horizontal" | "expanded" | "autoClose" | "onExpandedChange" | "onToggle"> & {
+}> & Omit<import("react").HTMLAttributes<MdFabToolbarElement>, "variant" | "vertical" | "horizontal" | "expanded" | "autoClose" | "onToggle" | "onExpandedChange"> & {
     children?: React.ReactNode;
     className?: string;
 } & import("react").RefAttributes<MdFabToolbarElement>>;

@@ -16,7 +16,7 @@ const MdNavigationRail = createComponent({
   tagName: "md-navigation-rail",
   displayName: "MdNavigationRail",
   props: { activeIndex: "active-index", activeTab: null, expanded: "expanded", hideInactiveLabels: "hide-inactive-labels", horizontal: "horizontal", itemAlign: "item-align", noMenu: "no-menu" },
-  attrs: ["active"],
+  attrs: ["active", "hide-inactive-label"],
   events: { onChange: "change", onNavigationBarActivated: "navigation-bar-activated", onNavigationRailToggle: "navigation-rail-toggle" }
 });
 export {

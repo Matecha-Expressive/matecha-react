@@ -6,11 +6,11 @@ export declare const MdNavigationRailItem: import("react").ForwardRefExoticCompo
     children?: React.ReactNode;
     className?: string;
 } & import("react").RefAttributes<MdNavigationRailItemElement>>;
-export declare const MdNavigationRail: import("react").ForwardRefExoticComponent<Partial<Pick<MdNavigationRailElement, "horizontal" | "activeIndex" | "hideInactiveLabels" | "expanded" | "noMenu" | "itemAlign" | "activeTab">> & import("../create-component.js").ExtraAttrs<"active"> & import("../create-component.js").EventHandlers<{
+export declare const MdNavigationRail: import("react").ForwardRefExoticComponent<Partial<Pick<MdNavigationRailElement, "horizontal" | "activeIndex" | "hideInactiveLabels" | "expanded" | "noMenu" | "itemAlign" | "activeTab">> & import("../create-component.js").ExtraAttrs<"active" | "hide-inactive-label"> & import("../create-component.js").EventHandlers<{
     onChange: "change";
     onNavigationBarActivated: "navigation-bar-activated";
     onNavigationRailToggle: "navigation-rail-toggle";
-}> & Omit<import("react").HTMLAttributes<MdNavigationRailElement>, "horizontal" | "active" | "activeIndex" | "hideInactiveLabels" | "expanded" | "noMenu" | "itemAlign" | "onChange" | "activeTab" | "onNavigationBarActivated" | "onNavigationRailToggle"> & {
+}> & Omit<import("react").HTMLAttributes<MdNavigationRailElement>, "horizontal" | "active" | "hide-inactive-label" | "activeIndex" | "hideInactiveLabels" | "expanded" | "noMenu" | "itemAlign" | "onChange" | "activeTab" | "onNavigationBarActivated" | "onNavigationRailToggle"> & {
     children?: React.ReactNode;
     className?: string;
 } & import("react").RefAttributes<MdNavigationRailElement>>;
