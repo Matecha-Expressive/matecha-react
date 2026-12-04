@@ -31,4 +31,4 @@ export interface CreateOptions<K extends string, Ev extends Record<string, strin
     /** React prop name → DOM event name, e.g. { onChange: "change" } */
     events: Ev;
 }
-export declare function createComponent<E extends HTMLElement, K extends keyof E = never, Ev extends Record<string, string> = {}, X extends string = never>(o: CreateOptions<K & string, Ev, X>): React.ForwardRefExoticComponent<React.PropsWithoutRef<ComponentProps<E, K, Ev, X>> & React.RefAttributes<E>>;
+export declare function createComponent<E extends HTMLElement, K extends keyof E = never, Ev extends Record<string, string> = {}, X extends string = never>(o: CreateOptions<K & string, Ev, X>): any;

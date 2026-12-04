@@ -1,6 +1,6 @@
 /**
  * @license
- * matecha 3.9.0 — Material 3 Expressive web components (Apache-2.0)
+ * matecha 4.0.0 — Material 3 Expressive web components (Apache-2.0)
  * API-compatible with @material/web v2.5.0. Built from the TypeScript sources in src/ — edit those, not this file.
  */
 import { createComponent } from "./create-component.js";
@@ -10,6 +10,7 @@ export * from "./components/badge.js";
 export * from "./components/bottom-app-bar.js";
 export * from "./components/bottom-sheet.js";
 export * from "./components/button.js";
+export * from "./components/button-group.js";
 export * from "./components/card.js";
 export * from "./components/carousel.js";
 export * from "./components/checkbox.js";
@@ -40,6 +41,7 @@ export * from "./components/search-bar.js";
 export * from "./components/search-view.js";
 export * from "./components/segmented-button.js";
 export * from "./components/select.js";
+export * from "./components/side-sheet.js";
 export * from "./components/slider.js";
 export * from "./components/snackbar.js";
 export * from "./components/split-button.js";

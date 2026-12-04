@@ -48,6 +48,8 @@ Class `MdListItem`
 | `disabled` | `disabled` | Boolean |  | ✓ |
 | `swipe-open` | `swipeOpen` | Boolean |  | ✓ |
 | `tap-toggle` | `tapToggle` | Boolean |  |  |
+| `height` | `itemHeight` | String |  |  |
+| `padding-block` | `paddingBlock` | String |  |  |
 
 **Other properties:** `isListItem`
 
@@ -64,6 +66,9 @@ Class `MdList`
 | Attribute | Property | Type | Default | Reflects |
 |---|---|---|---|---|
 | `flat` | `flat` | Boolean |  | ✓ |
+| `item-height` | `itemHeight` | String |  |  |
+| `item-padding-block` | `itemPaddingBlock` | String |  |  |
+| `item-gap` | `itemGap` | String |  |  |
 
 **Other properties:** `items`
 

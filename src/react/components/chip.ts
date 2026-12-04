@@ -3,37 +3,37 @@ import '../../components/chip/md-chip.js';             // registers the custom e
 import type { MdAssistChip as MdAssistChipElement, MdSuggestionChip as MdSuggestionChipElement, MdFilterChip as MdFilterChipElement, MdInputChip as MdInputChipElement, MdChipSet as MdChipSetElement } from '../../components/chip/md-chip.js';
 import { createComponent } from '../create-component.js';
 
-export const MdAssistChip = createComponent<MdAssistChipElement, 'alwaysFocusable' | 'disabled' | 'download' | 'elevated' | 'hasIcon' | 'href' | 'label' | 'softDisabled' | 'target', { onRemove: 'remove' }, 'avatar' | 'removable' | 'remove-only' | 'selected'>({
+export const MdAssistChip = createComponent<MdAssistChipElement, 'alwaysFocusable' | 'disabled' | 'download' | 'elevated' | 'hasIcon' | 'href' | 'label' | 'shape' | 'softDisabled' | 'target', { onRemove: 'remove' }, 'avatar' | 'removable' | 'remove-only' | 'selected'>({
   tagName: 'md-assist-chip', displayName: 'MdAssistChip',
-  props: { alwaysFocusable: 'always-focusable', disabled: 'disabled', download: 'download', elevated: 'elevated', hasIcon: 'has-icon', href: 'href', label: 'label', softDisabled: 'soft-disabled', target: 'target' },
+  props: { alwaysFocusable: 'always-focusable', disabled: 'disabled', download: 'download', elevated: 'elevated', hasIcon: 'has-icon', href: 'href', label: 'label', shape: 'shape', softDisabled: 'soft-disabled', target: 'target' },
   attrs: ['avatar', 'removable', 'remove-only', 'selected'],
   events: { onRemove: 'remove' },
 });
 
-export const MdSuggestionChip = createComponent<MdSuggestionChipElement, 'alwaysFocusable' | 'disabled' | 'download' | 'elevated' | 'hasIcon' | 'href' | 'label' | 'softDisabled' | 'target', { onRemove: 'remove' }, 'avatar' | 'removable' | 'remove-only' | 'selected'>({
+export const MdSuggestionChip = createComponent<MdSuggestionChipElement, 'alwaysFocusable' | 'disabled' | 'download' | 'elevated' | 'hasIcon' | 'href' | 'label' | 'shape' | 'softDisabled' | 'target', { onRemove: 'remove' }, 'avatar' | 'removable' | 'remove-only' | 'selected'>({
   tagName: 'md-suggestion-chip', displayName: 'MdSuggestionChip',
-  props: { alwaysFocusable: 'always-focusable', disabled: 'disabled', download: 'download', elevated: 'elevated', hasIcon: 'has-icon', href: 'href', label: 'label', softDisabled: 'soft-disabled', target: 'target' },
+  props: { alwaysFocusable: 'always-focusable', disabled: 'disabled', download: 'download', elevated: 'elevated', hasIcon: 'has-icon', href: 'href', label: 'label', shape: 'shape', softDisabled: 'soft-disabled', target: 'target' },
   attrs: ['avatar', 'removable', 'remove-only', 'selected'],
   events: { onRemove: 'remove' },
 });
 
-export const MdFilterChip = createComponent<MdFilterChipElement, 'alwaysFocusable' | 'disabled' | 'download' | 'elevated' | 'hasIcon' | 'hasSelectedIcon' | 'href' | 'label' | 'removable' | 'selected' | 'softDisabled' | 'target', { onChange: 'change', onInput: 'input', onRemove: 'remove' }, 'avatar' | 'remove-only'>({
+export const MdFilterChip = createComponent<MdFilterChipElement, 'alwaysFocusable' | 'disabled' | 'download' | 'elevated' | 'hasIcon' | 'hasSelectedIcon' | 'href' | 'label' | 'removable' | 'selected' | 'shape' | 'softDisabled' | 'target', { onChange: 'change', onInput: 'input', onRemove: 'remove' }, 'avatar' | 'remove-only'>({
   tagName: 'md-filter-chip', displayName: 'MdFilterChip',
-  props: { alwaysFocusable: 'always-focusable', disabled: 'disabled', download: 'download', elevated: 'elevated', hasIcon: 'has-icon', hasSelectedIcon: 'has-selected-icon', href: 'href', label: 'label', removable: 'removable', selected: 'selected', softDisabled: 'soft-disabled', target: 'target' },
+  props: { alwaysFocusable: 'always-focusable', disabled: 'disabled', download: 'download', elevated: 'elevated', hasIcon: 'has-icon', hasSelectedIcon: 'has-selected-icon', href: 'href', label: 'label', removable: 'removable', selected: 'selected', shape: 'shape', softDisabled: 'soft-disabled', target: 'target' },
   attrs: ['avatar', 'remove-only'],
   events: { onChange: 'change', onInput: 'input', onRemove: 'remove' },
 });
 
-export const MdInputChip = createComponent<MdInputChipElement, 'alwaysFocusable' | 'avatar' | 'disabled' | 'download' | 'elevated' | 'hasIcon' | 'href' | 'label' | 'removeOnly' | 'selected' | 'softDisabled' | 'target', { onChange: 'change', onInput: 'input', onRemove: 'remove' }, 'removable'>({
+export const MdInputChip = createComponent<MdInputChipElement, 'alwaysFocusable' | 'avatar' | 'disabled' | 'download' | 'elevated' | 'hasIcon' | 'href' | 'label' | 'removeOnly' | 'selected' | 'shape' | 'softDisabled' | 'target', { onChange: 'change', onInput: 'input', onRemove: 'remove' }, 'removable'>({
   tagName: 'md-input-chip', displayName: 'MdInputChip',
-  props: { alwaysFocusable: 'always-focusable', avatar: 'avatar', disabled: 'disabled', download: 'download', elevated: 'elevated', hasIcon: 'has-icon', href: 'href', label: 'label', removeOnly: 'remove-only', selected: 'selected', softDisabled: 'soft-disabled', target: 'target' },
+  props: { alwaysFocusable: 'always-focusable', avatar: 'avatar', disabled: 'disabled', download: 'download', elevated: 'elevated', hasIcon: 'has-icon', href: 'href', label: 'label', removeOnly: 'remove-only', selected: 'selected', shape: 'shape', softDisabled: 'soft-disabled', target: 'target' },
   attrs: ['removable'],
   events: { onChange: 'change', onInput: 'input', onRemove: 'remove' },
 });
 
-export const MdChipSet = createComponent<MdChipSetElement, never, {}, 'avatar' | 'elevated' | 'removable' | 'remove-only' | 'selected' | 'soft-disabled'>({
+export const MdChipSet = createComponent<MdChipSetElement, never, {}, 'avatar' | 'elevated' | 'removable' | 'remove-only' | 'selected' | 'shape' | 'soft-disabled'>({
   tagName: 'md-chip-set', displayName: 'MdChipSet',
   props: {} as Record<never, string | null>,
-  attrs: ['avatar', 'elevated', 'removable', 'remove-only', 'selected', 'soft-disabled'],
+  attrs: ['avatar', 'elevated', 'removable', 'remove-only', 'selected', 'shape', 'soft-disabled'],
   events: {},
 });

@@ -3,9 +3,9 @@ import '../../components/search-bar/md-search-bar.js';             // registers 
 import type { MdSearchBar as MdSearchBarElement } from '../../components/search-bar/md-search-bar.js';
 import { createComponent } from '../create-component.js';
 
-export const MdSearchBar = createComponent<MdSearchBarElement, 'alignment' | 'barHeight' | 'clearable' | 'disabled' | 'hasLeadingIcon' | 'hasTrailingIcon' | 'label' | 'name' | 'placeholder' | 'size' | 'value', { onClear: 'clear', onInput: 'input', onSearch: 'search' }, never>({
+export const MdSearchBar = createComponent<MdSearchBarElement, 'alignment' | 'barHeight' | 'clearable' | 'disabled' | 'hasActions' | 'hasLeadingIcon' | 'hasNavigationIcon' | 'hasTrailingIcon' | 'label' | 'name' | 'placeholder' | 'size' | 'value', { onClear: 'clear', onInput: 'input', onSearch: 'search' }, never>({
   tagName: 'md-search-bar', displayName: 'MdSearchBar',
-  props: { alignment: 'alignment', barHeight: 'bar-height', clearable: 'clearable', disabled: 'disabled', hasLeadingIcon: 'has-leading-icon', hasTrailingIcon: 'has-trailing-icon', label: 'label', name: 'name', placeholder: 'placeholder', size: 'size', value: 'value' },
+  props: { alignment: 'alignment', barHeight: 'bar-height', clearable: 'clearable', disabled: 'disabled', hasActions: 'has-actions', hasLeadingIcon: 'has-leading-icon', hasNavigationIcon: 'has-navigation-icon', hasTrailingIcon: 'has-trailing-icon', label: 'label', name: 'name', placeholder: 'placeholder', size: 'size', value: 'value' },
   attrs: [] as never[],
   events: { onClear: 'clear', onInput: 'input', onSearch: 'search' },
 });

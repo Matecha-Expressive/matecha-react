@@ -10,16 +10,16 @@ export const MdItem = createComponent<MdItemElement, never, {}, 'flat'>({
   events: {},
 });
 
-export const MdListItem = createComponent<MdListItemElement, 'disabled' | 'href' | 'swipeOpen' | 'tapToggle' | 'target' | 'type', {}, 'flat'>({
+export const MdListItem = createComponent<MdListItemElement, 'disabled' | 'href' | 'itemHeight' | 'paddingBlock' | 'swipeOpen' | 'tapToggle' | 'target' | 'type', {}, 'flat'>({
   tagName: 'md-list-item', displayName: 'MdListItem',
-  props: { disabled: 'disabled', href: 'href', swipeOpen: 'swipe-open', tapToggle: 'tap-toggle', target: 'target', type: 'type' },
+  props: { disabled: 'disabled', href: 'href', itemHeight: 'height', paddingBlock: 'padding-block', swipeOpen: 'swipe-open', tapToggle: 'tap-toggle', target: 'target', type: 'type' },
   attrs: ['flat'],
   events: {},
 });
 
-export const MdList = createComponent<MdListElement, 'flat', {}, never>({
+export const MdList = createComponent<MdListElement, 'flat' | 'itemGap' | 'itemHeight' | 'itemPaddingBlock', {}, never>({
   tagName: 'md-list', displayName: 'MdList',
-  props: { flat: 'flat' },
+  props: { flat: 'flat', itemGap: 'item-gap', itemHeight: 'item-height', itemPaddingBlock: 'item-padding-block' },
   attrs: [] as never[],
   events: {},
 });

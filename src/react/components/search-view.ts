@@ -3,9 +3,9 @@ import '../../components/search-view/md-search-view.js';             // register
 import type { MdSearchView as MdSearchViewElement } from '../../components/search-view/md-search-view.js';
 import { createComponent } from '../create-component.js';
 
-export const MdSearchView = createComponent<MdSearchViewElement, 'anchor' | 'anchorElement' | 'fullscreen' | 'name' | 'noClear' | 'open' | 'placeholder' | 'quick' | 'trigger' | 'value', { onClear: 'clear', onClose: 'close', onClosed: 'closed', onInput: 'input', onOpen: 'open', onOpened: 'opened', onSearch: 'search' }, never>({
+export const MdSearchView = createComponent<MdSearchViewElement, 'anchor' | 'anchorElement' | 'fullscreen' | 'heading' | 'name' | 'noClear' | 'open' | 'placeholder' | 'quick' | 'trigger' | 'value', { onClear: 'clear', onClose: 'close', onClosed: 'closed', onInput: 'input', onOpen: 'open', onOpened: 'opened', onSearch: 'search' }, never>({
   tagName: 'md-search-view', displayName: 'MdSearchView',
-  props: { anchor: 'anchor', anchorElement: null, fullscreen: 'fullscreen', name: 'name', noClear: 'no-clear', open: 'open', placeholder: 'placeholder', quick: 'quick', trigger: 'trigger', value: 'value' },
+  props: { anchor: 'anchor', anchorElement: null, fullscreen: 'fullscreen', heading: 'heading', name: 'name', noClear: 'no-clear', open: 'open', placeholder: 'placeholder', quick: 'quick', trigger: 'trigger', value: 'value' },
   attrs: [] as never[],
   events: { onClear: 'clear', onClose: 'close', onClosed: 'closed', onInput: 'input', onOpen: 'open', onOpened: 'opened', onSearch: 'search' },
 });
